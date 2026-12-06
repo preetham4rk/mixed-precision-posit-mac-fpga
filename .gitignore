@@ -1,0 +1,7 @@
+*.jou
+*.log
+*.str
+.Xil/
+vivado_proj/
+__pycache__/
+*.pyc
